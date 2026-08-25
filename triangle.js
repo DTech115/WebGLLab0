@@ -1,4 +1,4 @@
-// DT Nesimi
+// Diti Nesimi
 // WebGL lab 0, changing a red triangle to cyan-ish & creating a second one
 
 "use strict";
